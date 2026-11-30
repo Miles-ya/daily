@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "[政策原文]"
+      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《[政策原文]》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,17 +24,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：[政策原文]"
+      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-11-30T08:00:13+00:00",
-  "content_hash": "ed3edafcd51a0fe8690e9ece7ab4b8d876f32c3240528f5719bfa4b415428310",
+  "assessed_at": "2026-11-30T21:16:04+00:00",
+  "content_hash": "67cac887c5795efa6bc95e8857f00dc33a825f39f950fd51982bdbfeca22d12d",
   "importance": "normal",
-  "policy_id": "1cf80905d783503b3d93",
+  "policy_id": "13245869b27767e73bdc",
   "relevant": true,
   "score": 58,
   "topics": [
+    "产业方向",
     "创业机会",
     "宏观环境"
   ]
