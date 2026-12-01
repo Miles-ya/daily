@@ -1,0 +1,42 @@
+{
+  "analysis": {
+    "affected_industries": [],
+    "city_signals": [],
+    "confidence": 0.35,
+    "deadlines": [],
+    "evidence": [
+      "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见"
+    ],
+    "funds_flow": {
+      "confirmed": [],
+      "unknown": [
+        "未启用 AI 分析，尚未核验具体资金安排。"
+      ]
+    },
+    "importance": "normal",
+    "importance_reason": "目前为征求意见稿；同时影响多个关注领域",
+    "macro_signals": [],
+    "one_sentence": "商务部征求意见《商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见》，完整影响仍需结合原文判断。",
+    "opportunities_1_3y": [],
+    "policy_tools": [],
+    "risks": [
+      "当前仅完成规则识别，不能替代完整政策解析。"
+    ],
+    "student_signals": [],
+    "what_changed": [
+      "征求意见：商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见"
+    ]
+  },
+  "analysis_status": "pending",
+  "assessed_at": "2026-12-01T15:52:42+00:00",
+  "content_hash": "137e2f1f6f7ac214629c28d6e5e7b41c5c165cd31de3d46dc578d155445afa5b",
+  "importance": "normal",
+  "policy_id": "f12dc57ad3cfbfc03016",
+  "relevant": true,
+  "score": 35,
+  "topics": [
+    "创业机会",
+    "就业与城市",
+    "宏观环境"
+  ]
+}

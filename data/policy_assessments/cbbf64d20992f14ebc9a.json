@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "商务部等9部门关于深入推进再生资源回收体系建设  促进回收行业高质量发展的意见"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部等9部门关于深入推进再生资源回收体系建设  促进回收行业高质量发展的意见》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "正式发布：商务部等9部门关于深入推进再生资源回收体系建设  促进回收行业高质量发展的意见"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-11-30T21:16:04+00:00",
-  "content_hash": "67cac887c5795efa6bc95e8857f00dc33a825f39f950fd51982bdbfeca22d12d",
+  "assessed_at": "2026-12-01T15:53:31+00:00",
+  "content_hash": "f1556c0d68e81a7f050c48c91ace50a8a13dbbb120bd31075fdea2413bbd7556",
   "importance": "normal",
-  "policy_id": "13245869b27767e73bdc",
+  "policy_id": "cbbf64d20992f14ebc9a",
   "relevant": true,
   "score": 58,
   "topics": [
