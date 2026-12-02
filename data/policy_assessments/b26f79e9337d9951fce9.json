@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,18 +24,17 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "正式发布：商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-01T15:52:50+00:00",
-  "content_hash": "1b50be62c14c43b39887810fcbeff7510f6c1fd5cfb79b547112484b8806164a",
+  "assessed_at": "2026-12-02T21:35:03+00:00",
+  "content_hash": "f73e655c53c54a19da8a8cf9c5b455f0969f0268c3f6b24f301ed34ef9e658c6",
   "importance": "normal",
-  "policy_id": "5b7e718959ddd6ac3067",
+  "policy_id": "b26f79e9337d9951fce9",
   "relevant": true,
   "score": 58,
   "topics": [
-    "产业方向",
     "创业机会",
     "宏观环境"
   ]

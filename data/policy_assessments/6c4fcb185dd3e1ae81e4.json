@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "2027年甘草及甘草制品出口配额招标公告"
+      "[政策原文]"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《2027年甘草及甘草制品出口配额招标公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《[政策原文]》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,17 +24,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：2027年甘草及甘草制品出口配额招标公告"
+      "正式发布：[政策原文]"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-01T15:52:46+00:00",
-  "content_hash": "71832ff7c93f7b7f47fe3a86a232add8e5cb44177aa83f093acc78538ddbc728",
+  "assessed_at": "2026-12-02T21:35:40+00:00",
+  "content_hash": "aa366b494bd1dfd68a668ae6d576a8880cacaf4c5a0e3fdfb0888deb02cba0b7",
   "importance": "normal",
-  "policy_id": "9815d58ad5959245edfd",
+  "policy_id": "6c4fcb185dd3e1ae81e4",
   "relevant": true,
   "score": 58,
   "topics": [
+    "产业方向",
     "创业机会",
     "宏观环境"
   ]
