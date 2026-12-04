@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "[政策原文]"
+      "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《[政策原文]》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,18 +24,17 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：[政策原文]"
+      "正式发布：商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-02T21:35:40+00:00",
-  "content_hash": "aa366b494bd1dfd68a668ae6d576a8880cacaf4c5a0e3fdfb0888deb02cba0b7",
+  "assessed_at": "2026-12-04T00:56:06+00:00",
+  "content_hash": "110f2afd0e770fee69c27b45dd23176aedb1f52e97993d3d0de1af6453d67b8d",
   "importance": "normal",
-  "policy_id": "6c4fcb185dd3e1ae81e4",
+  "policy_id": "812ac63ea031f1fc6058",
   "relevant": true,
   "score": 58,
   "topics": [
-    "产业方向",
     "创业机会",
     "宏观环境"
   ]
