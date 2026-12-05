@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "2027年甘草及甘草制品出口配额招标公告"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《2027年甘草及甘草制品出口配额招标公告》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,18 +24,17 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "正式发布：2027年甘草及甘草制品出口配额招标公告"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-04T13:32:38+00:00",
-  "content_hash": "67cac887c5795efa6bc95e8857f00dc33a825f39f950fd51982bdbfeca22d12d",
+  "assessed_at": "2026-12-05T07:28:52+00:00",
+  "content_hash": "71832ff7c93f7b7f47fe3a86a232add8e5cb44177aa83f093acc78538ddbc728",
   "importance": "normal",
-  "policy_id": "13245869b27767e73bdc",
+  "policy_id": "9815d58ad5959245edfd",
   "relevant": true,
   "score": 58,
   "topics": [
-    "产业方向",
     "创业机会",
     "宏观环境"
   ]
