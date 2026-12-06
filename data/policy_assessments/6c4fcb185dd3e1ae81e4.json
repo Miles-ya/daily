@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部公告2026年第37号 公布对原产于日本的进口二氯二氢硅反倾销调查的初步裁定"
+      "[政策原文]"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -14,9 +14,9 @@
       ]
     },
     "importance": "normal",
-    "importance_reason": "同时影响多个关注领域",
+    "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部公告2026年第37号 公布对原产于日本的进口二氯二氢硅反倾销调查的初步裁定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《[政策原文]》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,16 +24,16 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部公告2026年第37号 公布对原产于日本的进口二氯二氢硅反倾销调查的初步裁定"
+      "正式发布：[政策原文]"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-06T07:18:49+00:00",
-  "content_hash": "d16459571e62b63aed4b8c5ed9f37f66a712898e3ebff25cbd56fe81e47ac5c2",
+  "assessed_at": "2026-12-06T17:00:32+00:00",
+  "content_hash": "aa366b494bd1dfd68a668ae6d576a8880cacaf4c5a0e3fdfb0888deb02cba0b7",
   "importance": "normal",
-  "policy_id": "b340b66839bb44b3a04f",
+  "policy_id": "6c4fcb185dd3e1ae81e4",
   "relevant": true,
-  "score": 43,
+  "score": 58,
   "topics": [
     "产业方向",
     "创业机会",
