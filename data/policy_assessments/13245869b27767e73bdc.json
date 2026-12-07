@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
+      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,17 +24,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
+      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-07T07:50:44+00:00",
-  "content_hash": "110f2afd0e770fee69c27b45dd23176aedb1f52e97993d3d0de1af6453d67b8d",
+  "assessed_at": "2026-12-07T21:44:26+00:00",
+  "content_hash": "67cac887c5795efa6bc95e8857f00dc33a825f39f950fd51982bdbfeca22d12d",
   "importance": "normal",
-  "policy_id": "812ac63ea031f1fc6058",
+  "policy_id": "13245869b27767e73bdc",
   "relevant": true,
   "score": 58,
   "topics": [
+    "产业方向",
     "创业机会",
     "宏观环境"
   ]
