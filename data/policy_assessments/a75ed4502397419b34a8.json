@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告"
+      "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告"
+      "正式发布：商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-08T10:48:54+00:00",
-  "content_hash": "6c33d1115e5fc8639fa4301ab94dcea4ada7f57b1ed270a8439d8fb5439aad6e",
+  "assessed_at": "2026-12-09T11:03:00+00:00",
+  "content_hash": "e99b0f3aeb56a09f9ecfa90f30273f965e58b80da1fdfabea966e944a6a4543c",
   "importance": "normal",
-  "policy_id": "d6fdea6d1a6f74df065a",
+  "policy_id": "a75ed4502397419b34a8",
   "relevant": true,
   "score": 58,
   "topics": [
