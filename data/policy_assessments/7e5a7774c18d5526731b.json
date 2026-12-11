@@ -28,10 +28,10 @@
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-10T14:17:45+00:00",
-  "content_hash": "137e2f1f6f7ac214629c28d6e5e7b41c5c165cd31de3d46dc578d155445afa5b",
+  "assessed_at": "2026-12-11T14:54:01+00:00",
+  "content_hash": "20a50cc46aad33f29ecb5e10de4a0b2fc3b32d5cc5c4f68428bc3eb3d9b76c88",
   "importance": "normal",
-  "policy_id": "f12dc57ad3cfbfc03016",
+  "policy_id": "7e5a7774c18d5526731b",
   "relevant": true,
   "score": 35,
   "topics": [

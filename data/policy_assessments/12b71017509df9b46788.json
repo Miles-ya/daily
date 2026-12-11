@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "财政部等三部门明确平潭综合实验区货物进出口税收政策"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定》，完整影响仍需结合原文判断。",
+    "one_sentence": "财政部正式发布《财政部等三部门明确平潭综合实验区货物进出口税收政策》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,19 +24,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定"
+      "正式发布：财政部等三部门明确平潭综合实验区货物进出口税收政策"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-10T14:17:49+00:00",
-  "content_hash": "1b50be62c14c43b39887810fcbeff7510f6c1fd5cfb79b547112484b8806164a",
+  "assessed_at": "2026-12-11T14:53:50+00:00",
+  "content_hash": "93fdc31d332edb10f1e62d200d829c19e53ace227dbe79b163810686b4dd0273",
   "importance": "normal",
-  "policy_id": "5b7e718959ddd6ac3067",
+  "policy_id": "12b71017509df9b46788",
   "relevant": true,
   "score": 58,
   "topics": [
-    "产业方向",
-    "创业机会",
+    "资金流向",
     "宏观环境"
   ]
 }

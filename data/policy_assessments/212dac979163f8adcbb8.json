@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "2027年甘草及甘草制品出口配额招标公告"
+      "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《2027年甘草及甘草制品出口配额招标公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：2027年甘草及甘草制品出口配额招标公告"
+      "正式发布：商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-10T14:17:41+00:00",
-  "content_hash": "71832ff7c93f7b7f47fe3a86a232add8e5cb44177aa83f093acc78538ddbc728",
+  "assessed_at": "2026-12-11T14:54:28+00:00",
+  "content_hash": "d3450cd4f7d17925ff993282dde26a87981e9e4c3b798ffaeef4e8d8be68f073",
   "importance": "normal",
-  "policy_id": "9815d58ad5959245edfd",
+  "policy_id": "212dac979163f8adcbb8",
   "relevant": true,
   "score": 58,
   "topics": [
