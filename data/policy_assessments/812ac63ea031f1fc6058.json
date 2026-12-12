@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "2027年甘草及甘草制品出口配额招标公告"
+      "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《2027年甘草及甘草制品出口配额招标公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：2027年甘草及甘草制品出口配额招标公告"
+      "正式发布：商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-11T14:53:57+00:00",
-  "content_hash": "637221f0dbf994c4cbe00400561a8cecee71a7aa0ae1b90bc144999a7b46a567",
+  "assessed_at": "2026-12-12T14:41:05+00:00",
+  "content_hash": "110f2afd0e770fee69c27b45dd23176aedb1f52e97993d3d0de1af6453d67b8d",
   "importance": "normal",
-  "policy_id": "062e2b45656b4a5d8923",
+  "policy_id": "812ac63ea031f1fc6058",
   "relevant": true,
   "score": 58,
   "topics": [
