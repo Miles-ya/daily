@@ -13,8 +13,8 @@
         "未启用 AI 分析，尚未核验具体资金安排。"
       ]
     },
-    "importance": "important",
-    "importance_reason": "包含重要政策工具或制度变化；出现明确资金或资源配置线索；同时影响多个关注领域",
+    "importance": "normal",
+    "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
     "one_sentence": "商务部正式发布《[政策原文]》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
@@ -28,15 +28,13 @@
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-13T13:14:42+00:00",
-  "content_hash": "970f8b4be35eb64a7f77c2d8e0b208f121c248be8ba935b4fd1e49ed276781da",
-  "importance": "important",
-  "policy_id": "6ab1b7a3ad54f9d25705",
+  "assessed_at": "2026-12-14T13:53:04+00:00",
+  "content_hash": "d3450cd4f7d17925ff993282dde26a87981e9e4c3b798ffaeef4e8d8be68f073",
+  "importance": "normal",
+  "policy_id": "5963da8742d3ff322090",
   "relevant": true,
-  "score": 73,
+  "score": 58,
   "topics": [
-    "产业方向",
-    "资金流向",
     "创业机会",
     "宏观环境"
   ]

@@ -3,9 +3,11 @@
     "affected_industries": [],
     "city_signals": [],
     "confidence": 0.35,
-    "deadlines": [],
+    "deadlines": [
+      "2027-01-01"
+    ],
     "evidence": [
-      "2027年甘草及甘草制品出口配额招标公告"
+      "财政部、海关总署、税务总局发布公告明确调整消费税征收环节等有关事项"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +18,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《2027年甘草及甘草制品出口配额招标公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "财政部正式发布《财政部、海关总署、税务总局发布公告明确调整消费税征收环节等有关事项》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,18 +26,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：2027年甘草及甘草制品出口配额招标公告"
+      "正式发布：财政部、海关总署、税务总局发布公告明确调整消费税征收环节等有关事项"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-13T13:11:25+00:00",
-  "content_hash": "637221f0dbf994c4cbe00400561a8cecee71a7aa0ae1b90bc144999a7b46a567",
+  "assessed_at": "2026-12-14T13:52:21+00:00",
+  "content_hash": "0a789c529c8ae945e6132a119d75eca0d6689fed2285190843d2724c1c5bc914",
   "importance": "normal",
-  "policy_id": "062e2b45656b4a5d8923",
+  "policy_id": "1da00d9ff56e7f1fe39f",
   "relevant": true,
   "score": 58,
   "topics": [
-    "创业机会",
+    "资金流向",
     "宏观环境"
   ]
 }
