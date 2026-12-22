@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部等5部门关于调整《向特定国家（地区）出口易制毒化学品管理目录》的公告"
+      "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部等5部门关于调整《向特定国家（地区）出口易制毒化学品管理目录》的公告》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部等5部门关于调整《向特定国家（地区）出口易制毒化学品管理目录》的公告"
+      "正式发布：商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-21T14:59:44+00:00",
-  "content_hash": "deb7670c5d15da346f5f0580619f0a0601b78829645fca473af8c749d8efa13c",
+  "assessed_at": "2026-12-22T06:33:03+00:00",
+  "content_hash": "023c78e26bed1f471f566ecad1b3b97afebf01e1789ab28034c1a2cdfb04f158",
   "importance": "normal",
-  "policy_id": "500761308ef141ef250f",
+  "policy_id": "8fb95023d9225ae88a45",
   "relevant": true,
   "score": 43,
   "topics": [
