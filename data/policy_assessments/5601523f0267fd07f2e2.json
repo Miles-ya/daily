@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部关于下达2027年农产品出口配额第一次分配数量的通知"
+      "关于开展数据赋能服务业扩能提质行动的通知(发改数据〔2026〕1801号)"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部关于下达2027年农产品出口配额第一次分配数量的通知》，完整影响仍需结合原文判断。",
+    "one_sentence": "国家发展改革委正式发布《关于开展数据赋能服务业扩能提质行动的通知(发改数据〔2026〕1801号)》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,18 +24,20 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部关于下达2027年农产品出口配额第一次分配数量的通知"
+      "正式发布：关于开展数据赋能服务业扩能提质行动的通知(发改数据〔2026〕1801号)"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-22T14:55:32+00:00",
-  "content_hash": "bc4845969bd822f36d273a7d0dfea2b7d7b626cd07fc2c896d69c929c7edab1d",
+  "assessed_at": "2026-12-23T05:49:44+00:00",
+  "content_hash": "9f033973ca1510aecb8995df0c3e7d94003a62163533751cb389709aa78c658b",
   "importance": "normal",
-  "policy_id": "7871e801743915e1c8c4",
+  "policy_id": "5601523f0267fd07f2e2",
   "relevant": true,
   "score": 58,
   "topics": [
+    "产业方向",
     "创业机会",
+    "就业与城市",
     "宏观环境"
   ]
 }
