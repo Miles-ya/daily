@@ -1,0 +1,41 @@
+{
+  "analysis": {
+    "affected_industries": [],
+    "city_signals": [],
+    "confidence": 0.35,
+    "deadlines": [],
+    "evidence": [
+      "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单"
+    ],
+    "funds_flow": {
+      "confirmed": [],
+      "unknown": [
+        "未启用 AI 分析，尚未核验具体资金安排。"
+      ]
+    },
+    "importance": "normal",
+    "importance_reason": "同时影响多个关注领域",
+    "macro_signals": [],
+    "one_sentence": "商务部正式发布《商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单》，完整影响仍需结合原文判断。",
+    "opportunities_1_3y": [],
+    "policy_tools": [],
+    "risks": [
+      "当前仅完成规则识别，不能替代完整政策解析。"
+    ],
+    "student_signals": [],
+    "what_changed": [
+      "正式发布：商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单"
+    ]
+  },
+  "analysis_status": "pending",
+  "assessed_at": "2026-12-24T13:42:41+00:00",
+  "content_hash": "f553c2c21f7224ba4023e984e429d3d6d6f2ef6912f942e48fba201c9e2088dd",
+  "importance": "normal",
+  "policy_id": "17a8267da6d57625e075",
+  "relevant": true,
+  "score": 43,
+  "topics": [
+    "创业机会",
+    "宏观环境"
+  ]
+}
