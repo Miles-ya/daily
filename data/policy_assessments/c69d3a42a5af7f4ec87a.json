@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定"
+      "商务部关于下达2027年农产品出口配额第一次分配数量的通知"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部关于下达2027年农产品出口配额第一次分配数量的通知》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定"
+      "正式发布：商务部关于下达2027年农产品出口配额第一次分配数量的通知"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-24T13:42:29+00:00",
-  "content_hash": "3720c401805fa2fce8539c0d9b5300239cc9f4b1b18dcf9369491e499094897e",
+  "assessed_at": "2026-12-25T05:45:12+00:00",
+  "content_hash": "b46059dda6ae3b98fa8bb76545daefda148be8b118671a347f2cec7cc7b9f6d2",
   "importance": "normal",
-  "policy_id": "c28e390f9c8db16732d5",
+  "policy_id": "c69d3a42a5af7f4ec87a",
   "relevant": true,
   "score": 58,
   "topics": [
