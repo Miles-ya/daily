@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "国家金融监督管理总局 商务部关于加强商务和保险协同 做好内贸险有关工作的通知"
+      "商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "包含重要政策工具或制度变化；同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《国家金融监督管理总局 商务部关于加强商务和保险协同 做好内贸险有关工作的通知》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,20 +24,18 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：国家金融监督管理总局 商务部关于加强商务和保险协同 做好内贸险有关工作的通知"
+      "正式发布：商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-28T06:03:33+00:00",
-  "content_hash": "a331eedb1e1fcd9225aa8db68a8b23bf196221a618a9aabb122c410ae97e6953",
+  "assessed_at": "2026-12-28T16:19:18+00:00",
+  "content_hash": "3720c401805fa2fce8539c0d9b5300239cc9f4b1b18dcf9369491e499094897e",
   "importance": "normal",
-  "policy_id": "da6db9f953fbbfcf2165",
+  "policy_id": "c28e390f9c8db16732d5",
   "relevant": true,
   "score": 58,
   "topics": [
-    "产业方向",
     "创业机会",
-    "就业与城市",
     "宏观环境"
   ]
 }
