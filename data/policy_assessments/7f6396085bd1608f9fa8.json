@@ -1,0 +1,42 @@
+{
+  "analysis": {
+    "affected_industries": [],
+    "city_signals": [],
+    "confidence": 0.35,
+    "deadlines": [],
+    "evidence": [
+      "关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)"
+    ],
+    "funds_flow": {
+      "confirmed": [],
+      "unknown": [
+        "未启用 AI 分析，尚未核验具体资金安排。"
+      ]
+    },
+    "importance": "important",
+    "importance_reason": "包含重要政策工具或制度变化；出现明确资金或资源配置线索；同时影响多个关注领域",
+    "macro_signals": [],
+    "one_sentence": "国家发展改革委正式发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)》，完整影响仍需结合原文判断。",
+    "opportunities_1_3y": [],
+    "policy_tools": [],
+    "risks": [
+      "当前仅完成规则识别，不能替代完整政策解析。"
+    ],
+    "student_signals": [],
+    "what_changed": [
+      "正式发布：关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)"
+    ]
+  },
+  "analysis_status": "pending",
+  "assessed_at": "2026-12-29T15:44:28+00:00",
+  "content_hash": "bf71481d84230bd1767d4b9fde6db3675c5bbab7520ae4a4fce9465a9ec8093e",
+  "importance": "important",
+  "policy_id": "7f6396085bd1608f9fa8",
+  "relevant": true,
+  "score": 73,
+  "topics": [
+    "产业方向",
+    "资金流向",
+    "宏观环境"
+  ]
+}

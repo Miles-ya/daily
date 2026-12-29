@@ -5,7 +5,7 @@
     "confidence": 0.35,
     "deadlines": [],
     "evidence": [
-      "关于发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知"
+      "商务部关于印发《2027年蔺草及蔺草制品出口配额第一次招标中标企业名单及其额度表》的通知"
     ],
     "funds_flow": {
       "confirmed": [],
@@ -16,7 +16,7 @@
     "importance": "normal",
     "importance_reason": "同时影响多个关注领域",
     "macro_signals": [],
-    "one_sentence": "商务部正式发布《关于发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知》，完整影响仍需结合原文判断。",
+    "one_sentence": "商务部正式发布《商务部关于印发《2027年蔺草及蔺草制品出口配额第一次招标中标企业名单及其额度表》的通知》，完整影响仍需结合原文判断。",
     "opportunities_1_3y": [],
     "policy_tools": [],
     "risks": [
@@ -24,14 +24,14 @@
     ],
     "student_signals": [],
     "what_changed": [
-      "正式发布：关于发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知"
+      "正式发布：商务部关于印发《2027年蔺草及蔺草制品出口配额第一次招标中标企业名单及其额度表》的通知"
     ]
   },
   "analysis_status": "pending",
-  "assessed_at": "2026-12-29T06:57:31+00:00",
-  "content_hash": "89d21e8cea31b2340d0381248d6597a2646ac8e7a0550d20c853b6b141dd9696",
+  "assessed_at": "2026-12-29T15:44:32+00:00",
+  "content_hash": "48d23e2be3180e3f109aa4ac8a732b130e0af78d19898b9cf5e9f31f5fe94f23",
   "importance": "normal",
-  "policy_id": "1a3dbc74c63292385875",
+  "policy_id": "658b7f4353689aa38f3d",
   "relevant": true,
   "score": 43,
   "topics": [
